@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Tip calculator app</title>
+
+</head>
+<body>
+    <img src="./images/logo.svg" alt="logo">
+  <main>
+    
+    <div class="calculator-inputs">
+      <div class="input-group">
+        <label for="bill">Bill</label>
+        <div>
+          <img src="./images/icon-dollar.svg" alt="dollor icon">
+          <input id="bill-input" type="number" class="input-field" min="0" step="0.01" placeholder="0">
+        </div>
+      </div>
+      <div class="tip-section">
+        <label>Select Tip %</label>
+        <div class="tip-btn-container">
+          <button class="tip-btn" data-tip="5">5%</button>
+          <button class="tip-btn" data-tip="10">10%</button>
+          <button class="tip-btn" data-tip="15">15%</button>
+          <button class="tip-btn" data-tip="25">25%</button>
+          <button class="tip-btn" data-tip="50">50%</button>
+          <input type="number" id="custom-tip-input" class="input-field custom-input" min="1" placeholder="Custom">
+      
+        </div>
+      </div>
+      <div class="input-group">
+        <label for="people-input">Number of People</label>
+        <div>
+          <img src="./images/icon-person.svg" alt="person icon">
+          <input type="number" id="people-input" class="input-field" min="1" placeholder="0">
+        </div>
+      </div>
+    </div>
+    <div class="calculator-bill">
+      <div class="tip-amount">
+        <p>Tip Amount <br>/ person</p>
+        <h1 class="amount-price"></h1>
+      </div>
+      <div class="tip-amount">
+        <p>Total<br>/ person</p>
+        <h1 class="total-price"></h1>
+      </div>
+      <button class="reset-btn">Reset</button>
+    </div>
+  </main>
+
+  
+  
+<script src="./index.js" charset="UTF-8"></script>
+</body>
+</html>
